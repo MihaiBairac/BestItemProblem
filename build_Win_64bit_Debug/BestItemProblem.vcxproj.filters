@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\bestItemSingle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\findBestItemSingleTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\bestItemMultiple.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\findBestItemMultipleTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\catch2\catch.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\bestItemSingle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\MihaiBairac\Downloads\bestItemProblem\code\src\bestItemMultiple.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{81F51D0D-D03A-3B36-8E22-E083AB05ECF7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{8BBD7134-9BAC-39E2-9171-197BD2CBF984}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
